@@ -1,7 +1,7 @@
 package = "gardusi-lua"
 version = "0.1.0-1"
 source = {
-  url = "git://github.com/gardusi-gustavo/package-lua",
+  url = "git://github.com/organization-oss/package-lua",
 }
 description = {
   summary = "Small, dependency-free Lua helpers for embedded automation.",
